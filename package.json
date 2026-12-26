@@ -1,0 +1,15 @@
+{
+  "name": "qixin",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "栖心：受认知行为疗法启发的 iOS 适配情绪、身体与用药记录 PWA",
+  "scripts": {
+    "start": "node server.mjs",
+    "test": "node tests/core.test.mjs",
+    "icons": "python tools/make_icons.py"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
